@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0029-divide-two-integers) |
+| [0050-powx-n](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0050-powx-n) |
 | [0096-unique-binary-search-trees](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0096-unique-binary-search-trees) |
 | [0227-basic-calculator-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0227-basic-calculator-ii) |
 | [0380-insert-delete-getrandom-o1](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0380-insert-delete-getrandom-o1) |
@@ -397,4 +398,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0054-spiral-matrix) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
