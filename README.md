@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0016-3sum-closest) |
 | [0031-next-permutation](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0031-next-permutation) |
 | [0040-combination-sum-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0040-combination-sum-ii) |
+| [0054-spiral-matrix](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0054-spiral-matrix) |
 | [0057-insert-interval](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0057-insert-interval) |
 | [0079-word-search](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0079-word-search) |
 | [0152-maximum-product-subarray](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0152-maximum-product-subarray) |
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0240-search-a-2d-matrix-ii) |
@@ -391,4 +393,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0778-swim-in-rising-water](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0778-swim-in-rising-water) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
