@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0012-integer-to-roman) |
+| [0146-lru-cache](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0146-lru-cache) |
 | [0305-number-of-islands-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0305-number-of-islands-ii) |
 | [0380-insert-delete-getrandom-o1](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0380-insert-delete-getrandom-o1) |
 | [0621-task-scheduler](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0621-task-scheduler) |
@@ -337,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0146-lru-cache) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0362-design-hit-counter](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0362-design-hit-counter) |
 | [0380-insert-delete-getrandom-o1](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0380-insert-delete-getrandom-o1) |
@@ -388,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0092-reverse-linked-list-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0092-reverse-linked-list-ii) |
+| [0146-lru-cache](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0146-lru-cache) |
 ## Topological Sort
 |  |
 | ------- |
@@ -408,4 +411,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0050-powx-n) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
