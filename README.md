@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0655-print-binary-tree](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0655-print-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2467-most-profitable-path-in-a-tree](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/2467-most-profitable-path-in-a-tree) |
 ## Binary Search Tree
 |  |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0655-print-binary-tree](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0655-print-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Array
 |  |
 | ------- |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1345-jump-game-iv](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/1345-jump-game-iv) |
 | [1429-first-unique-number](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/1429-first-unique-number) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2747-count-zero-request-servers](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/2747-count-zero-request-servers) |
 | [3026-maximum-good-subarray-sum](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/3026-maximum-good-subarray-sum) |
 | [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i) |
@@ -230,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0778-swim-in-rising-water](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0778-swim-in-rising-water) |
 | [0815-bus-routes](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0815-bus-routes) |
 | [1345-jump-game-iv](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/1345-jump-game-iv) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2467-most-profitable-path-in-a-tree](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/2467-most-profitable-path-in-a-tree) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Queue
@@ -334,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0655-print-binary-tree](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0655-print-binary-tree) |
 | [0778-swim-in-rising-water](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0778-swim-in-rising-water) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2467-most-profitable-path-in-a-tree](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/2467-most-profitable-path-in-a-tree) |
 ## Design
 |  |
