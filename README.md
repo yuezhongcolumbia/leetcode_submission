@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0096-unique-binary-search-trees) |
+| [0140-word-break-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0152-maximum-product-subarray) |
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0040-combination-sum-ii) |
 | [0079-word-search](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0079-word-search) |
 | [0095-unique-binary-search-trees-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0095-unique-binary-search-trees-ii) |
+| [0140-word-break-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0140-word-break-ii) |
 ## Tree
 |  |
 | ------- |
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0054-spiral-matrix) |
 | [0057-insert-interval](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0057-insert-interval) |
 | [0079-word-search](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0079-word-search) |
+| [0140-word-break-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0152-maximum-product-subarray) |
 | [0164-maximum-gap](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0164-maximum-gap) |
 | [0200-number-of-islands](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0200-number-of-islands) |
@@ -167,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0012-integer-to-roman) |
+| [0140-word-break-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0140-word-break-ii) |
 | [0146-lru-cache](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0146-lru-cache) |
 | [0305-number-of-islands-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0305-number-of-islands-ii) |
 | [0380-insert-delete-getrandom-o1](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0380-insert-delete-getrandom-o1) |
@@ -306,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0012-integer-to-roman) |
 | [0038-count-and-say](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0038-count-and-say) |
 | [0079-word-search](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0079-word-search) |
+| [0140-word-break-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0140-word-break-ii) |
 | [0227-basic-calculator-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0227-basic-calculator-ii) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0402-remove-k-digits](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0402-remove-k-digits) |
@@ -356,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Trie
 |  |
 | ------- |
+| [0140-word-break-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0140-word-break-ii) |
 | [1268-search-suggestions-system](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/1268-search-suggestions-system) |
 ## Rejection Sampling
 |  |
@@ -420,4 +426,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0146-lru-cache) |
+## Memoization
+|  |
+| ------- |
+| [0140-word-break-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0140-word-break-ii) |
 <!---LeetCode Topics End-->
