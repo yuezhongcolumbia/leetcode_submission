@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0227-basic-calculator-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0227-basic-calculator-ii) |
 | [0380-insert-delete-getrandom-o1](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0380-insert-delete-getrandom-o1) |
 | [0470-implement-rand10-using-rand7](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0470-implement-rand10-using-rand7) |
+| [0772-basic-calculator-iii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0772-basic-calculator-iii) |
 | [3524-find-x-value-of-array-i](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/3524-find-x-value-of-array-i) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3871-count-commas-in-range-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/3871-count-commas-in-range-ii) |
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0227-basic-calculator-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0227-basic-calculator-ii) |
 | [0402-remove-k-digits](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0402-remove-k-digits) |
+| [0772-basic-calculator-iii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0772-basic-calculator-iii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 ## Monotonic Stack
@@ -318,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0424-longest-repeating-character-replacement) |
 | [0767-reorganize-string](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0767-reorganize-string) |
+| [0772-basic-calculator-iii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0772-basic-calculator-iii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1268-search-suggestions-system](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/1268-search-suggestions-system) |
 | [2938-separate-black-and-white-balls](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/2938-separate-black-and-white-balls) |
@@ -425,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0050-powx-n) |
+| [0772-basic-calculator-iii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0772-basic-calculator-iii) |
 ## Doubly-Linked List
 |  |
 | ------- |
