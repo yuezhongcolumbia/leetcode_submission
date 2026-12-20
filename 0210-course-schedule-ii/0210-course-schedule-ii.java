@@ -1,72 +1,45 @@
 class Solution {
-    List<Integer> res;
-    List<List<Integer>> graph;
-    List<List<Integer>> graphPre;
-    int[] state;
     public int[] findOrder(int numCourses, int[][] prerequisites) {
-    //     directed graph
-
- 
-    //        0      5         0: 1 , 2    1:3  2 : 3
-    //     1    2              3:1 , 2   1:0   2:0 0
-    //  3         3
-
-    //   dfs:
-    //     1. build two graphs, one to find the root, another to traverse.
-    //     2. visit for cycle detection
-        // 3.its kind of hard to use dfs to attempt to explore all courses
-        
-         //
-         graph = new ArrayList<>();
-      
-         res = new ArrayList<>();
-         state = new int[numCourses];
-         for(int i = 0; i < numCourses; i++){
-            graph.add(new ArrayList<>());
-          
-         }
-         for(int[] preRequisite: prerequisites){
-            int node = preRequisite[0];
-            int pre = preRequisite[1];
-            graph.get(pre).add(node);
-           
-         }
-          for(int i = 0; i < numCourses; i++){
-            if (state[i] == 0){
-                if (!dfs(i)){
-                    return new int[]{};
+        // [0,1] [1,2] [2,3]
+        //set up graph, neighbor
+        Map<Integer, List<Integer>> graph = new HashMap<>();
+        int[] neighbor = new int[numCourses];
+        for(int i = 0; i < numCourses; i++){
+            graph.put(i, new ArrayList<>());
+        }
+        for(int[] prerequisite: prerequisites){
+            int pre = prerequisite[1];
+            int crs = prerequisite[0];
+            graph.get(pre).add(crs);
+            neighbor[crs]++;
+        }
+        //queue leaves, add them to result as well
+        Queue<Integer> q = new LinkedList<>();
+        List<Integer> res = new ArrayList<>();
+        for(int i = 0; i < numCourses; i++){
+            if (neighbor[i] == 0){
+                res.add(i);
+                q.add(i);
+            }
+        }
+        while(!q.isEmpty()){
+            int cur = q.poll();
+            for(int nextCourse: graph.get(cur)){
+                neighbor[nextCourse]--;
+                if (neighbor[nextCourse] == 0){
+                    q.add(nextCourse);
+                    res.add(nextCourse);
                 }
             }
-          }
-          Collections.reverse(res);
-
-        return res.stream().mapToInt(Integer::intValue).toArray();
-
-    }
-    
-    //        0      5         0: 1 , 2    1:3  2 : 3
-    //     1    2              3:1 , 2   1:0   2:0 0
-    //  3      3  4
-
-//  2       0
-//      1
-  
-
-    public boolean dfs(int node){
-        
-        if(state[node] == 1){
-            return false;
         }
-        state[node] = 1;
-        List<Integer> nextCourse = graph.get(node);
-        for(int next: nextCourse){
-            if (state[next] == 2) continue;
-            if(!dfs(next)){
-                return false;
-            }
+        //if res list is smaller than numCourses means there are cycles.
+        if (res.size() < numCourses){
+            return new int[]{};
         }
-        res.add(node);
-        state[node] =2;
-        return true;
+        int[] result = new int[numCourses];
+        for(int i = 0; i < res.size(); i++){
+            result[i] = res.get(i);
+        }
+        return result;
     }
 }
