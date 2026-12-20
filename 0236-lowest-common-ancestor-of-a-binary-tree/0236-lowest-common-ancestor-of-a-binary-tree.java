@@ -8,23 +8,23 @@
  * }
  */
 class Solution {
-    TreeNode lca;
     public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {
-       lca = null;
-        dfs(root, p, q);
-        return lca;
-       
-    }
-    public int dfs(TreeNode root, TreeNode p, TreeNode q){
-        if (root == null) return 0;
-        int leftCount = dfs(root.left, p, q);
-        int rightCount = dfs(root.right, p, q);
-        int cur = (root.val == p.val || root.val == q.val) ? 1 : 0;
-        
-        int totalCount = leftCount+rightCount+cur;
-        if (totalCount == 2 && lca == null){
-            lca = root;
+      
+        if (root == null) return null;
+        // 1. if cur is p or q, return itself;
+        // 2. one null, another not null, return the non null one;
+        // 3. both not null, return itself;
+        if (root == p || root == q){
+            return root;
         }
-        return totalCount;
+        TreeNode leftBranch = lowestCommonAncestor(root.left, p, q);
+        TreeNode rightBranch =  lowestCommonAncestor(root.right, p, q);
+        if (leftBranch != null && rightBranch != null){
+            return root;
+        }
+        if (leftBranch != null && rightBranch == null) return leftBranch;
+        if (leftBranch == null && rightBranch != null) return rightBranch;
+        return null;
+
     }
 }
