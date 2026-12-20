@@ -239,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0655-print-binary-tree](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0655-print-binary-tree) |
 | [0778-swim-in-rising-water](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0778-swim-in-rising-water) |
 | [0815-bus-routes](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0815-bus-routes) |
+| [0886-possible-bipartition](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0886-possible-bipartition) |
 | [1345-jump-game-iv](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/1345-jump-game-iv) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2467-most-profitable-path-in-a-tree](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/2467-most-profitable-path-in-a-tree) |
@@ -298,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0210-course-schedule-ii) |
+| [0886-possible-bipartition](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0886-possible-bipartition) |
 | [2467-most-profitable-path-in-a-tree](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/2467-most-profitable-path-in-a-tree) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4046-minimum-cost-path-with-at-most-k-turns](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/4046-minimum-cost-path-with-at-most-k-turns) |
@@ -349,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0655-print-binary-tree](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0655-print-binary-tree) |
 | [0778-swim-in-rising-water](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0778-swim-in-rising-water) |
+| [0886-possible-bipartition](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0886-possible-bipartition) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2467-most-profitable-path-in-a-tree](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/2467-most-profitable-path-in-a-tree) |
 ## Design
@@ -396,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0200-number-of-islands) |
 | [0305-number-of-islands-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0305-number-of-islands-ii) |
 | [0778-swim-in-rising-water](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0778-swim-in-rising-water) |
+| [0886-possible-bipartition](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0886-possible-bipartition) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Divide and Conquer
 |  |
@@ -437,4 +441,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0140-word-break-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0140-word-break-ii) |
+## Graph Coloring
+|  |
+| ------- |
+| [0886-possible-bipartition](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0886-possible-bipartition) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0886-possible-bipartition](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0886-possible-bipartition) |
 <!---LeetCode Topics End-->
