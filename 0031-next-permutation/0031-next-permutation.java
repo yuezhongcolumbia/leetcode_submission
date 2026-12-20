@@ -1,40 +1,48 @@
 class Solution {
     public void nextPermutation(int[] nums) {
-        // 1,2,4,3 -> 1,3,2,4
-        // 1,3,4,2
+        // 1,2,3 -> 1,3,2 -> 2,1,3
 
-        // find the pivot -> the point when it stops to be decending order
-        // swap that with number is incremently larger that appeared after the pivot
-        // we want to sort the subarray after the point in ascending order
+        // 131421 -> 132411
 
-        // 1,2,3
-        int n = nums.length;
-        int idx = n - 1;
-        while(idx > 0 && nums[idx] <= nums[idx - 1]){
-            idx --;
-        }
-        if (idx == 0){
-            Arrays.sort(nums);
-            return;
-        }
-        int pivot = nums[idx -1];
-        for(int i = n - 1; i >= idx; i--){
-            if (nums[i] > pivot){
-                int tmp = pivot;
-                nums[idx - 1] = nums[i];
-                nums[i] = pivot;
+        int pivot = -1;
+        for (int i = nums.length - 2; i >= 0; i--){
+            if (nums[i] < nums[i + 1]){
+                pivot = i;
                 break;
             }
         }
-        int l = idx;
-        int r = n - 1;
-        while(l < r){
-            int tmp = nums[l];
-            nums[l] = nums[r];
-            nums[r] = tmp;
-            l++;
-            r--;
+        if (pivot == -1){
+            Arrays.sort(nums);
+            return;
         }
+        int pivotNum = nums[pivot];
+        int swapIdx = -1;
+        for(int i = nums.length - 1; i > pivot; i--){
+            if (nums[i] > pivotNum){
+                swapIdx = i;
+                break;
+            }
+        }
+        swap(nums, pivot, swapIdx);
+        reverse(nums, pivot + 1, nums.length - 1);
+        
 
+
+    }
+    public void swap(int[] arr, int i, int j){
+        int a = arr[i];
+        int b = arr[j];
+        int tmp = a;
+        arr[i] = b;
+        arr[j] = tmp;
+    }
+    public void reverse(int[] arr, int i, int j){
+        int left = i;
+        int right = j;
+        while (left < right){
+            swap(arr, left, right);
+            left++;
+            right--;
+        }
     }
 }
