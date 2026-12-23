@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0055-jump-game) |
 | [0095-unique-binary-search-trees-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0096-unique-binary-search-trees) |
 | [0140-word-break-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0140-word-break-ii) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0031-next-permutation) |
 | [0040-combination-sum-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0040-combination-sum-ii) |
 | [0054-spiral-matrix](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0057-insert-interval) |
 | [0079-word-search](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0079-word-search) |
 | [0140-word-break-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0140-word-break-ii) |
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0055-jump-game) |
 | [0253-meeting-rooms-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0253-meeting-rooms-ii) |
 | [0402-remove-k-digits](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0402-remove-k-digits) |
 | [0621-task-scheduler](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0621-task-scheduler) |
