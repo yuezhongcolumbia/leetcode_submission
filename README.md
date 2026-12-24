@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0040-combination-sum-ii) |
+| [0052-n-queens-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0052-n-queens-ii) |
 | [0079-word-search](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0079-word-search) |
 | [0095-unique-binary-search-trees-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0095-unique-binary-search-trees-ii) |
 | [0140-word-break-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0140-word-break-ii) |
@@ -460,4 +461,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0886-possible-bipartition](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0886-possible-bipartition) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/yuezhongcolumbia/leetcode_submission/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
