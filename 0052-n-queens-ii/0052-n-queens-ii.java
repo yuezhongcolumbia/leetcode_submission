@@ -15,14 +15,18 @@ class Solution {
             System.out.println("res:   " + res);
             return;
         }
+        boolean isPlaced = false;
         for(int i = 0; i < n; i++){
             if (isValid(r, i)){
                 System.out.println("row" + r);
                 System.out.println("col" + i);
                 board[r][i] = true;
+                isPlaced = true;
                 backtrack(r + 1);
                 board[r][i] = false;
+                isPlaced = false;
             }
+            if (isPlaced) continue;
         }
     }
     public boolean isValid(int r, int c){
